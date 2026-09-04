@@ -13,7 +13,7 @@ Na parte superior central temos o título "AVENTURAS DE ABELHA",  em letras gran
 No lado direito da tela tem uma imagem relacionada ao filme "Querida, Encolhi as Crianças", que é um elemento visual complementar da interface.
 
 ## O jogo
-<img width="1593" height="896" alt="Captura de tela 2026-09-03 215421" src="https://github.com/user-attachments/assets/12e2677f-f79e-47e0-ba2a-6fadf69887c8" />
+<img width="1920" height="1080" alt="ABELHA" src="https://github.com/user-attachments/assets/1dbf17db-7266-4b7f-9bb7-33f0aa4b6321" />
 A cena principal do jogo adapta o momento em que as crianças, após serem encolhidas, utilizam uma abelha para atravessar o enorme jardim. na adaptação, o jogador assume o controle da abelha e deve realizar o percurso enquanto desvia dos elementos do cenário. A abelha possui movimento automático para frente, fazendo com que o jogador se preocupe principalmente com sua direção. o jogador poderá movimentá-la para cima, baixo, esquerda e direita utilizando as teclas W, S, A e D. O jardim será construído para representar a diferença de escala causada pelo encolhimento das crianças, fazendo com que elementos comuns, como folhas, flores, galhos, pedras e outros objetos, funcionem como grandes obstáculos durante o voo. Durante o percurso, a abelha deverá evitar os obstáculos para chegar ao final da fase. Caso colida com um obstáculo, o jogador perderá uma vida e poderá retornar ao início ou ao último ponto de controle. O jogador começará com 3 vidas. ao perder todas elas, a partida será encerrada e a cena de créditos será exibida. após os créditos, o jogador retornará ao menu inicial, podendo iniciar uma nova partida.
 
 
