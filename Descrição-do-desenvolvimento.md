@@ -18,7 +18,7 @@ A cena principal do jogo adapta o momento em que as crianças, após serem encol
 
 
 ## Game over
-<img width="1593" height="898" alt="Captura de tela 2026-09-03 215437" src="https://github.com/user-attachments/assets/0fda87c8-5843-40cd-a317-22855a8460f5" />
+<img width="1920" height="1080" alt="ABELHA OVER" src="https://github.com/user-attachments/assets/8b1d0113-e8ab-44ad-b9d1-65443ca2bd45" />
 A imagem tem um fundo branco e, na região superior, o texto "GAME OVER", utilizando uma fonte grande, preta e em negrito. Abaixo do título temos um único botão chamado "Reiniciar", que permite ao jogador iniciar novamente a partida. O botão segue o mesmo padrão visual do menu principal, utilizando fundo vermelho, texto branco, tamanho grande e cantos arredondados.
 
 # Conceitos
